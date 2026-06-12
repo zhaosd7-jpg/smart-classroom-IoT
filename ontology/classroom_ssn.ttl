@@ -1,0 +1,33 @@
+@prefix ex: <http://example.org/classroom#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+
+ex:classroom_101 a sosa:FeatureOfInterest .
+
+ex:co2 a sosa:ObservableProperty .
+ex:temperature a sosa:ObservableProperty .
+ex:humidity a sosa:ObservableProperty .
+ex:occupancy a sosa:ObservableProperty .
+
+ex:co2_sensor a sosa:Sensor ;
+    sosa:observes ex:co2 ;
+    ex:unit "ppm" ;
+    ex:samplingIntervalSeconds 5 ;
+    ex:featureOfInterest ex:classroom_101 .
+
+ex:temperature_sensor a sosa:Sensor ;
+    sosa:observes ex:temperature ;
+    ex:unit "C" ;
+    ex:samplingIntervalSeconds 5 ;
+    ex:featureOfInterest ex:classroom_101 .
+
+ex:humidity_sensor a sosa:Sensor ;
+    sosa:observes ex:humidity ;
+    ex:unit "%" ;
+    ex:samplingIntervalSeconds 5 ;
+    ex:featureOfInterest ex:classroom_101 .
+
+ex:occupancy_sensor a sosa:Sensor ;
+    sosa:observes ex:occupancy ;
+    ex:unit "people" ;
+    ex:samplingIntervalSeconds 5 ;
+    ex:featureOfInterest ex:classroom_101 .

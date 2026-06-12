@@ -1,0 +1,26 @@
+[
+  {
+    "service_id": "collect_environment_data",
+    "description": "Collect the latest classroom environment data from all sensors."
+  },
+  {
+    "service_id": "detect_atomic_events",
+    "description": "Evaluate threshold-based atomic semantic events from observations."
+  },
+  {
+    "service_id": "infer_complex_event",
+    "description": "Infer higher-level classroom risk events from active atomic events."
+  },
+  {
+    "service_id": "open_window_recommendation",
+    "description": "Recommend opening windows to improve classroom ventilation."
+  },
+  {
+    "service_id": "notify_building_manager",
+    "description": "Notify the building manager about the classroom condition."
+  },
+  {
+    "service_id": "log_incident",
+    "description": "Record the event and response workflow for audit and review."
+  }
+]

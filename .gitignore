@@ -1,0 +1,39 @@
+# Python 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存与编译文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# 本地开发/IDE 相关
+.agents/
+.codex/
+.omc/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
+*.orig
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+*.egg-info/
